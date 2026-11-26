@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: music-reference-finder
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: YOUTUBE_API_KEY
+        sync: false   # you will be asked to paste it in the Render dashboard

@@ -1,0 +1,8 @@
+{
+  "name": "music-reference-finder",
+  "version": "1.0.0",
+  "description": "Find YouTube music references from keywords",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
